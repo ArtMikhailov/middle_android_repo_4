@@ -35,10 +35,6 @@ class SettingsRepositoryImpl(
             dataStore.edit { preferences: MutablePreferences ->
                 preferences[REFRESH_PERIOD_KEY] = periodic
                 preferences[FIRST_LAUNCH_DELAY_KEY] = delayed
-                _state.value = SettingContainer(
-                    periodic = periodic,
-                    delayed = delayed
-                )
             }
         }
     }
